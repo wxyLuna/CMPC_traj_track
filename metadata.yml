@@ -1,0 +1,12 @@
+---
+:id: 272633171
+:submitters:
+- :name: Luna Wu
+  :email: wxyluna@umich.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-09-29 22:57:42.103838000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-09-29 15:57:42.103838000 Z
+:status: processed
+:score: 100.0
